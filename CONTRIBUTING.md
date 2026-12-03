@@ -6,7 +6,7 @@ Thank you for helping Reefglass. Pick an open issue, keep each pull request focu
 
 Reefglass works completely offline. Clone or download the repository, then open [`Aquarium/index.html`](Aquarium/index.html) in a desktop browser. No local server, account, API key, package installation, or network access is required.
 
-Do not add external network requests or third-party runtime dependencies. Images, data, scripts, styles, fonts, and sounds used by the aquarium must remain available locally.
+Do not add external network requests or third-party dependencies, including development dependencies. Images, data, scripts, styles, fonts, and sounds used by the aquarium must remain available locally.
 
 ## Run the portable tests
 
